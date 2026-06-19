@@ -1,0 +1,7 @@
+status,position
+Backlog,1
+Pendiente,2
+En Progreso,3
+En Revision,4
+Bloqueado,5
+Completado,6

@@ -1,0 +1,3 @@
+project_id,name,description,start_date,expected_end_date,status,leader_user_id
+P001,Portal Interno,Centralizar flujos operativos,2026-06-01,2026-08-15,Activo,U001
+P002,Modelo de Indicadores,Metricas ejecutivas automatizadas,2026-05-20,2026-07-30,Activo,U003

@@ -1,0 +1,3 @@
+subtask_id,task_id,name,status
+ST001,T001,Listar tablas base,Completado
+ST002,T001,Validar relaciones,En Progreso

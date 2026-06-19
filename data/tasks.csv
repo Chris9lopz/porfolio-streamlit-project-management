@@ -1,0 +1,4 @@
+task_id,name,description,project_id,created_at,due_date,status,urgency,importance,estimated_effort_hours,priority,updated_at,is_deleted
+T001,Definir modelo ER,Alinear entidades principales,P001,2026-06-03T09:00:00,2026-06-12,En Progreso,4,5,12,Critica,2026-06-10T09:00:00,False
+T002,Construir dashboard ejecutivo,KPIs y visualizaciones Plotly,P002,2026-06-04T10:00:00,2026-06-18,Pendiente,3,4,20,Alta,2026-06-10T09:00:00,False
+T003,Revisar capacidad semanal,Detectar sobreasignacion,P001,2026-06-05T11:00:00,2026-06-20,Backlog,2,4,8,Media,2026-06-10T09:00:00,False
